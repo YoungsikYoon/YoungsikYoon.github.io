@@ -20,6 +20,6 @@ social: false # includes social icons at the bottom of the page
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. candidate in Computer Science and Engineering at POSTECH, advised by Prof. Jungseul Ok, and expect to graduate in February 2027. I study how to spend computation where it matters: which experts a mixture-of-experts language model should route to, when an LLM should plan at test time, and where a reinforcement learning agent should explore. Previously, I was a research intern at Microsoft Research Asia, mentored by Wei Chen and Siwei Wang.
+I am a Ph.D. candidate in Computer Science and Engineering at POSTECH, advised by Prof. Jungseul Ok. I have defended my thesis and will graduate in February 2027. I study how to spend computation where it matters: which experts a mixture-of-experts language model should route to, when an LLM should plan at test time, and where a reinforcement learning agent should explore. Previously, I was a research intern at Microsoft Research Asia, mentored by Wei Chen and Siwei Wang.
 
 You can reach me at <a href="mailto:ysyoon97@postech.ac.kr"><i class="fa-solid fa-envelope"></i></a> &nbsp; <a href="https://scholar.google.com/citations?user=s82gfdAAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a> &nbsp; <a href="https://www.linkedin.com/in/youngsik-yoon" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
