@@ -16,7 +16,25 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{
+        },{id: "news-two-papers-were-accepted-to-iclr-2026-combinatorial-rising-bandits-and-experience-based-knowledge-correction-for-robust-planning-in-minecraft",
+          title: 'Two papers were accepted to ICLR 2026: Combinatorial Rising Bandits and Experience-based Knowledge...',
+          description: "",
+          section: "News",},{id: "news-pat-planning-after-trial-for-efficient-test-time-code-generation-was-accepted-to-acl-2026",
+          title: 'PaT: Planning-after-Trial for Efficient Test-Time Code Generation was accepted to ACL 2026.',
+          description: "",
+          section: "News",},{id: "news-confidence-gated-transductive-test-generation-for-code-reranking-was-accepted-to-findings-of-emnlp-2026",
+          title: 'Confidence-Gated Transductive Test Generation for Code Reranking was accepted to Findings of EMNLP...',
+          description: "",
+          section: "News",},{id: "news-recognized-as-a-top-reviewer-for-neurips-2026",
+          title: 'Recognized as a Top Reviewer for NeurIPS 2026.',
+          description: "",
+          section: "News",},{id: "news-rising-multi-armed-bandits-with-known-horizons-was-accepted-to-iclr-2027",
+          title: 'Rising Multi-Armed Bandits with Known Horizons was accepted to ICLR 2027.',
+          description: "",
+          section: "News",},{id: "news-successfully-defended-my-ph-d-thesis",
+          title: 'Successfully defended my Ph.D. thesis.',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
