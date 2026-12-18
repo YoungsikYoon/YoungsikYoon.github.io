@@ -2,12 +2,17 @@
 layout: about
 title: Home
 permalink: /
-subtitle: <a href='#'>POSTECH</a>. ML Lab.
+subtitle:
 
 profile:
   align: left
   image: ysyoon_profile.jpg
   image_circular: false # crops the image to make it circular
+
+announcements:
+  enabled: true
+  scrollable: false
+  limit: 6
 
 education: true
 selected_papers: true # includes a list of papers marked as "selected={true}"
